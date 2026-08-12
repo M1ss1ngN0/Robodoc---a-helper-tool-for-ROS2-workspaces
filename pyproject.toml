@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robodoc"
+version = "0.1.0"
+description = "RoboDoc — a ROS 2 workspace diagnostician. Deterministic, rule-based, runs fully offline."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Saksham" }]
+dependencies = [
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+robodoc = "robodoc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["robodoc*"]
